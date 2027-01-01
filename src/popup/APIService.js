@@ -32,6 +32,10 @@ const API_ROUTE = {
     method: "POST",
     path: "/api/aliases/:alias_id/contacts",
   },
+  GET_REVERSE_ALIASES: {
+    method: "GET",
+    path: "/api/aliases/:alias_id/contacts?page_id=:page_id",
+  },
   GET_API_KEY_FROM_COOKIE: { method: "POST", path: "/api/api_key" },
 };
 
